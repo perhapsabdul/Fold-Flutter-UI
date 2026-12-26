@@ -11,5 +11,3 @@
 [![Fold’s dark gallery with search, filters, and interactive controls](assets/home.webp)](https://fold-ui.netlify.app/)
 
 ![Dark mode showing the Action Button widget and Copy Dart control](assets/code.webp)
-
-<p align="center">Made by <a href="https://github.com/perhapsabdul"><strong>Abdul Rahman</strong></a></p>
